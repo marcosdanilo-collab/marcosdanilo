@@ -1,0 +1,15 @@
+header{
+    background-color: #04BF8A;
+    text-align: center;
+    margin-bottom: auto;
+    width: 50px;
+}
+
+img{
+    border-radius: 50%;
+    width: 200px;
+}
+
+.texto{
+text-align: center;
+}
